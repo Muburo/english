@@ -52,7 +52,7 @@
 
 1. `progress/progress-YYYY-MM.md` に保存
 2. `progress/TIMELINE.md` に当月の行を追記（一言コメント付き）
-3. Obsidian `<vault>/100_Notes/1.YYYY年/進化レポート — YYYY-MM.md` に同一内容のノートを作成（`—` は em-dash）
+3. Obsidian `<vault>/100_Notes/倉庫/進化レポート — YYYY-MM.md` に同一内容のノートを作成（`—` は em-dash）
 4. Obsidian `<vault>/05_Knowledge/98.🗄 裏方/💬 英語の歩み/進化レポート.md`（インデックス）にリンクを追記し、TIMELINE 表を同期する
 5. 練習方法が変わった月は `history/PRACTICE-HISTORY.md` と Obsidian 歩みノートの年表にも追記
 6. **表現ストックを更新する**（下記「表現ストック更新」参照。レポート生成とワンセット）
