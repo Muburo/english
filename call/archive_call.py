@@ -9,7 +9,7 @@
                  記録を call/calls.jsonl（1行=1通話）・phrases.jsonl（1行=候補1件）へ。同じ id は上書き
   3. コミット … commit → push（push 失敗は報告だけ。commit できなければゴミ箱に移さない）
   4. ゴミ箱   … Obsidian の元ページを OS のゴミ箱へ
-書式の正本: ~/.claude/skills/english-call/references/page-format.md
+書式の正本: ~/.claude/skills/english-odai/references/call-page-format.md（2026-12-09 english-call を english-odai に統合）
 """
 import io, re, sys, pathlib
 
