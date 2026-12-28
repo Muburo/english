@@ -1,0 +1,1 @@
+Excuse me, sir. There is something I would like to talk to you about. This is my child, our charge. This is the new fee. I have a feeling that this is a little bit expensive. We didn't order a lot, especially this meal ticket, and besides, 700 yuan is a little bit expensive. Would you double-check again, please?
