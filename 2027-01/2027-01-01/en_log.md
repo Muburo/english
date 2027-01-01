@@ -1,0 +1,7 @@
+- Well, give me a sec.
+- OK. I'm ready.
+- The first, I'd like a tomato pasta.
+- トマトパスタ and garlic shrimp.
+- And also, I'd like a small Coke fried potato. That'd be great.
+- Sorry, would you say that again?
+- with pasta.
